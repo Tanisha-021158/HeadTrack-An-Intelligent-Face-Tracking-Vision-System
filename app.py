@@ -15,8 +15,8 @@ if not cap.isOpened():
     raise RuntimeError("Camera not accessible")
 
 # prefer 1280x720, but fallback if camera doesn't support
-cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
-cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
 
 mp_face = mp.solutions.face_detection
 face_detector = mp_face.FaceDetection(min_detection_confidence=0.5)
@@ -37,7 +37,7 @@ alpha = 0.12
 
 # Calibration defaults
 KNOWN_FACE_WIDTH_CM = 15.0
-FOCAL_LENGTH = 700.0
+FOCAL_LENGTH = 420.0
 
 # Target zone size
 TARGET_ZONE_SIZE = 150
