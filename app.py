@@ -40,10 +40,10 @@ KNOWN_FACE_WIDTH_CM = 15.0
 FOCAL_LENGTH = 420.0
 
 # Target zone size
-TARGET_ZONE_SIZE = 150
+TARGET_ZONE_SIZE = 200
 
 # Matching threshold
-MATCH_DISTANCE_THRESHOLD_PX = 180
+MATCH_DISTANCE_THRESHOLD_PX = 180 #if face is being recognized as new too quickly change it to (200-220)
 
 running = True
 
